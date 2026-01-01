@@ -30,17 +30,6 @@ The goal of this project is not performance or production use, but to make the i
 No external cryptography libraries are used.
 
 ---
-
-## How to Run
-
-Clone the repository and run the Python file:
-
-```bash
-python aes_visualizer.py
-
-
-
-
 ## Default Test Vector
 The program is pre-filled with a standard AES test vector:
 
@@ -54,4 +43,16 @@ Expected Ciphertext:
 3925841d02dc09fbdc118597196a0b32
 
 This allows easy verification of the correctness of the implementation.
+
+---
+## How to Run
+
+Clone the repository and run the Python file:
+
+```bash
+python aes_visualizer.py
+
+
+
+
 
